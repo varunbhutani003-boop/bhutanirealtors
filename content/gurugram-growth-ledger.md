@@ -1,5 +1,15 @@
 # Gurugram Growth Ledger
 
+## Gurugram Growth Ledger — 28 Nov 2026: Emaar Launches a Grade-A Office Tower in Sector 65, the Same Sector as Marbella
+
+**Emaar Business Square brings new office space to Golf Course Extension Road.** Emaar India has launched Emaar Business Square, a Grade-A commercial tower in Sector 65 with flexible office floors above ground-floor retail. The building is pre-certified IGBC Platinum and has four basement parking levels, a double-height entrance lobby, separate lifts and entry for offices and shops, landscaped terraces for select offices and full power backup. It is registered with Haryana RERA under RC/REP/HARERA/GGM/1105/837/2026/77, dated 17 November 2026. The company has not published the tower's size, prices or completion date in the launch report, so check the HRERA registration for those details before committing. Source: [Construction World, 26 Nov 2026](https://www.constructionworld.in/latest-construction-news/real-estate-news/emaar-india-launches-grade-a-office-tower-in-gurugram/100953)
+
+**Why it matters for Golf Course Extension Road:** Offices are arriving beside the homes. Sector 65 already holds Emaar Marbella, Golf Estate and Trump Towers, and a new Grade-A tower from the same developer adds workplaces within a short drive of them. The launch report also lists the proposed Sector 56–Pachgaon metro corridor and the Greater Southern Peripheral Road among the future links for the site; both are still proposals. More on the corridor in our [Golf Course Extension Road area guide](/golf-course-extension-road-gurugram-guide).
+
+Explore more: See the [luxury builder floors in Emaar Marbella, Sector 65 Gurugram](/emaar-marbella-builder-floors-gurugram), follow the [Plot 21 construction progress](/emaar-marbella-builder-floors-construction-progress), or book a private site visit via WhatsApp on +91-9217648824.
+
+*General information only; not investment advice. Verify details with official sources.*
+
 ## Gurugram Growth Ledger — 20 Nov 2026: Elevated SPR Bids Close and NCR Luxury Prices Have Doubled in Five Years
 
 **1. Elevated Southern Peripheral Road: phase 1 bids were due by 18 November.** GMDA's tender for the first phase of the elevated SPR covers a 4.23 km corridor from Vatika Chowk to the Dwarka Expressway cloverleaf on the Delhi–Gurugram Expressway, at an estimated Rs 776 crore, on an EPC contract with completion planned within 30 months of the award. GMDA's chief engineer has described four elevated lanes in each direction between Vatika Chowk and NH-48, with service roads below. An earlier Rs 755 crore tender was scrapped in June after the state government sought changes. Two further phases, an interchange at Vatika Chowk and an 8.5 km elevated stretch towards Ghata, are at the project-report stage.
