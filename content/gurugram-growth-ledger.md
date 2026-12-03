@@ -1,5 +1,21 @@
 # Gurugram Growth Ledger
 
+## Gurugram Growth Ledger — 03 Dec 2026: Emaar Applies to Add 12 New Villas in Marbella, and Elevate Vista Launches on GCER
+
+**1. Marbella North: Emaar seeks HRERA registration for a new villa phase in Sectors 65–66.** Emaar India Limited has applied to Haryana RERA, Gurugram, to register "Marbella North", residential villas on 12 plots across 1.189 acres, described as Phase 7 of the residential plotted colony in Sectors 65 and 66. The application is dated 10 November 2026 and HRERA's public notice is dated 17 November 2026; the Authority has fixed a hearing for 7 December 2026 at 11 am. This is an application, not yet a registration, so sizes, prices and timelines are not public. Source: [HRERA Gurugram public notice, 17 Nov 2026 (PDF)](https://haryanarera.gov.in/login/viewPdf/NDI4Mw==)
+
+**2. Elevate Vista launched in Sector 63A.** Elevate Homes, the Hines–Conscient joint venture, launched Elevate Vista on 3 December 2026, its third project on Golf Course Extension Road after Elevate (delivered in 2024) and Elevate Reserve (under construction). Phase 1 covers 380 homes in four towers on 7.825 of the project's 10.5 acres, in 3.5- and 4.5-bedroom layouts of about 1,608 to 2,251 sq ft carpet, with prices starting at ₹7.1 crore. Phase 1 is registered as HARERA No. 69 of 2026, dated 5 November 2026; construction is scheduled to start in Q1 FY2028. Source: [HYBIZ.TV, 3 Dec 2026](https://hybiz.tv/elevate-homes-launches-elevate-vista-luxury-residences-on-golf-course-extension-road-gurugram/)
+
+**3. Senior living comes to Sector 67A.** HRERA has also put out a public notice on an application to register phase 2 (about 1.3 acres) of "Nivara by Smartworld" in Sector 67A, a group housing project licensed under Haryana's Retirement Housing Policy, with building plans approved on 12 November 2026. The hearing is on 14 December 2026. Source: [HRERA Gurugram public notice, 24 Nov 2026 (PDF)](https://haryanarera.gov.in/login/viewPdf/NDMwMg==)
+
+**4. Prices: Gurugram has more than doubled since 2019.** ANAROCK figures cited on 2 December put average residential capital values in Gurugram at about ₹13,350 per sq ft in Q2 2026, against about ₹6,150 per sq ft in 2019. Source: [The Realty Today, 2 Dec 2026](https://therealtytoday.com/news/property-price/after-a-sharp-property-price-rally-what-will-drive-gurugrams-next-real-estate-growth-phase)
+
+**Why it matters for Golf Course Extension Road:** Most new launches on the corridor are high-rise towers, with large apartments now starting around ₹7 crore. Marbella grows differently: a new phase adds a dozen villa plots to a gated, low-rise community, so supply of independent homes inside it stays small. Home-loan buyers should also watch the RBI policy decision due on 4 December. More on the corridor in our [Golf Course Extension Road area guide](/golf-course-extension-road-gurugram-guide).
+
+Explore more: See the [luxury builder floors in Emaar Marbella, Sector 65 Gurugram](/emaar-marbella-builder-floors-gurugram), follow the [Plot 21 construction progress](/emaar-marbella-builder-floors-construction-progress), or book a private site visit via WhatsApp on +91-9217648824.
+
+*General information only; not investment advice. Verify details with official sources.*
+
 ## Gurugram Growth Ledger — 28 Nov 2026: Emaar Launches a Grade-A Office Tower in Sector 65, the Same Sector as Marbella
 
 **Emaar Business Square brings new office space to Golf Course Extension Road.** Emaar India has launched Emaar Business Square, a Grade-A commercial tower in Sector 65 with flexible office floors above ground-floor retail. The building is pre-certified IGBC Platinum and has four basement parking levels, a double-height entrance lobby, separate lifts and entry for offices and shops, landscaped terraces for select offices and full power backup. It is registered with Haryana RERA under RC/REP/HARERA/GGM/1105/837/2026/77, dated 17 November 2026. The company has not published the tower's size, prices or completion date in the launch report, so check the HRERA registration for those details before committing. Source: [Construction World, 26 Nov 2026](https://www.constructionworld.in/latest-construction-news/real-estate-news/emaar-india-launches-grade-a-office-tower-in-gurugram/100953)
