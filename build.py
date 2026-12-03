@@ -68,6 +68,8 @@ CITY = [
 INTERIOR = ("illustrative-builder-floor-interior", "Space to make your own",
             "Illustrative interior styling only, not the actual unit, its finishes or specifications (photo: Spl Interiors / Unsplash)")
 PROGRESS = [
+    ("plot-21-basement-columns-rising-28-nov-2026", "28 November 2026", "Basement columns being cast with shuttering and props on the basement floor at Plot 21, Emaar Marbella, Sector 65, Gurugram"),
+    ("plot-21-retaining-wall-shuttering-28-nov-2026", "28 November 2026", "Retaining-wall shuttering along the basement edge at the Plot 21 builder floor site, Emaar Marbella Phase-II, Golf Course Extension Road"),
     ("plot-21-basement-column-cages-formwork-12-nov-2026", "12 November 2026", "Basement floor of the Plot 21 builder floor site with column reinforcement cages, retaining-wall formwork and starter bars, Emaar Marbella, Sector 65, Gurugram"),
     ("plot-21-retaining-wall-shuttering-along-plot-edge-12-nov-2026", "12 November 2026", "Retaining-wall steel and timber shuttering running along the plot edge, with the soil face covered in sheeting, at Plot 21, Emaar Marbella Phase-II, Golf Course Extension Road"),
     ("plot-21-basement-raft-retaining-wall-formwork-12-nov-2026", "12 November 2026", "Full basement floor of Plot 21 with column steel cages and retaining-wall shuttering, Emaar Marbella, Sector 65-66, Gurugram"),
@@ -272,7 +274,9 @@ def build_inner(slug, meta):
     if slug == "golf-course-extension-road-gurugram-guide":
         extra_top = '<div class="gallery">' + "".join(fig(*g) for g in CITY) + "</div>"
     if slug == "emaar-marbella-builder-floors-construction-progress":
-        extra_top = '<div class="gallery two">' + "".join(fig(*g) for g in PROGRESS) + "</div>"
+        extra_top = ('<figure class="reel"><video src="/assets/video/plot-21-construction-journey-reel.mp4" poster="/assets/video/plot-21-construction-journey-reel-poster.jpg" controls muted playsinline preload="metadata" style="width:100%;max-width:420px;display:block;margin:0 auto;border-radius:12px" aria-label="30-second video: the construction journey of Plot 21, Emaar Marbella, from steel mesh to basement columns"></video>'
+                     '<figcaption><strong>28 November 2026</strong> From steel mesh to basement columns: 30 seconds from our site.</figcaption></figure>'
+                     + '<div class="gallery two">' + "".join(fig(*g) for g in PROGRESS) + "</div>")
     body = f"""<div class="wrap content">
 {extra_top}
 <article class="prose">
@@ -308,7 +312,7 @@ def build_home():
         ("Basement + stilt parking", "Basement, stilt parking and four residential floors with a terrace above."),
         ("Gated Emaar community", "Marbella's own residents' club is under construction, plus access to the Marbella Phase-1 villas club."),
         ("Next to Golf Estate", "On Golf Course Extension Road, close to Gurugram's growing corporate and office corridor."),
-        ("Construction under way", "Bhoomi Pujan done on 4 November 2026; basement work in progress."),
+        ("Construction under way", "Bhoomi Pujan done on 4 November 2026; basement columns rising as of 28 November."),
     ]
     feat_html = "".join(f"<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>" for a, b in feats)
     gal = "".join(fig(*g) for g in GALLERY)
