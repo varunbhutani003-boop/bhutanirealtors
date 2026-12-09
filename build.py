@@ -264,8 +264,15 @@ def build_inner(slug, meta):
     extra_top = ""
     schema = []
     if slug == "emaar-marbella-builder-floors-gurugram":
-        extra_top = '<div class="gallery three">' + "".join(fig(*g) for g in NATURE) + "</div>"
+        extra_top = ('<figure class="reel"><video src="/assets/video/golf-estate-road-ifc-to-plot-21-reel.mp4" poster="/assets/video/golf-estate-road-ifc-to-plot-21-reel-poster.jpg" controls playsinline preload="metadata" style="width:100%;max-width:420px;display:block;margin:0 auto;border-radius:12px" aria-label="69-second video: the Golf Estate road from M3M IFC to Plot 21, Emaar Marbella Phase 2, with every landmark on the way"></video>'
+                     '<figcaption><strong>9 December 2026</strong> From M3M IFC to our Plot 21: every office, shop and landmark on the Golf Estate road, with the proposed metro.</figcaption></figure>'
+                     + '<div class="gallery three">' + "".join(fig(*g) for g in NATURE) + "</div>")
         schema.append(residence_schema())
+        schema.append({"@type": "VideoObject", "name": "Golf Estate road: from M3M IFC to Plot 21, Emaar Marbella Phase 2",
+                       "description": "Map and live drone video of the Golf Estate road, Sector 65-66, Gurugram: M3M IFC, AIPL Joy Central, Spaze Business Park, M3M Cosmopolitan, M3M Golf Estate, Trump Towers, M3M Latitude, Elan Empire, AIPL Autograph, M3M Tee Point, the fire station, Emaar Business Square and Plot 21, with the proposed Sector 56 to Pachgaon metro.",
+                       "thumbnailUrl": DOMAIN + "/assets/video/golf-estate-road-ifc-to-plot-21-reel-poster.jpg",
+                       "contentUrl": DOMAIN + "/assets/video/golf-estate-road-ifc-to-plot-21-reel.mp4",
+                       "uploadDate": "2026-12-09", "duration": "PT69S"})
         faqs = re.findall(r"\*\*(.+?\?)\*\*\s*\n(.+?)(?:\n\n|$)", body_md, flags=re.S)
         if faqs:
             schema.append({"@type": "FAQPage", "mainEntity": [

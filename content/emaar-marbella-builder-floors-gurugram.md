@@ -4,6 +4,10 @@
 
 This building is Bhutani Realtors' exclusive mandate. There is no other broker, listing or sales office for these four floors: every enquiry, site visit and booking comes through our team, which has been involved from the purchase of the plot to the steel going into the basement today. That means straight answers on documents, timelines and specifications from the people who actually know, and no competing quotes for the same unit. Alongside this mandate we offer [resale, rentals, plots, new launches and NRI property care](/real-estate-services-gurugram) across Gurugram.
 
+## From M3M IFC to Plot 21: one road, everything on it
+
+The video at the top of this page follows the Golf Estate road, the sector road that runs from M3M IFC on Golf Course Extension Road down to Emaar Marbella Phase 2. Along roughly a kilometre you pass M3M IFC and the AIPL Joy Central retail opposite it, Spaze Business Park, M3M Cosmopolitan, the Sector 65 police station, M3M Golf Estate with Trump Towers behind it, M3M Latitude and Kanjivaraam next door, the Marbella Phase 1 gate, Elan Empire and AIPL Autograph coming up, M3M Tee Point and the Sector 65 fire station. Plot 21 sits inside the Marbella Phase 2 gate right next to the fire station, with the newly launched Emaar Business Square on the open land beside our entrance. A metro corridor from Sector 56 to Pachgaon, with a stop proposed at Sector 66, has been planned along this belt; its final route is not yet published.
+
 ## Inside Emaar Marbella: tree-lined internal roads
 
 The internal roads of Emaar Marbella, the gated villa community in Sector 65-66 where our four independent builder floors are being built, are quiet and green. The concrete lanes are lined with clipped hedges and young trees, and the new residential towers going up along Golf Course Extension Road can be seen beyond the community boundary, a sign of how quickly this part of Gurugram is growing around Marbella's quiet, low-rise streets. Follow the build on our [Emaar Marbella construction progress page](/emaar-marbella-builder-floors-construction-progress).
