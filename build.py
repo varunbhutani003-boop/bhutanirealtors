@@ -12,6 +12,20 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
 DOMAIN = "https://www.bhutanirealtors.in"
 TODAY = datetime.date.today().isoformat()
+LASTMOD_FILE = None  # set in main()
+LASTMOD, LASTMOD_NEW, PAGES = {}, {}, {}
+
+
+def page_date(slug):
+    """Real last-modified date: changes only when the page's content file changes."""
+    import hashlib
+    p = os.path.join(ROOT, "content", (slug or "index") + ".md")
+    src = open(p).read() if os.path.exists(p) else ""
+    h = hashlib.sha1(src.encode()).hexdigest()[:12]
+    old = LASTMOD.get(slug or "/")
+    date = old["date"] if old and old.get("hash") == h else TODAY
+    LASTMOD_NEW[slug or "/"] = {"hash": h, "date": date}
+    return date
 
 BIZ = {
     "name": "Bhutani Realtors",
@@ -132,7 +146,7 @@ def page(slug, title, description, body, h1, *, schema_extra=None, image=None, k
             {"@type": "ListItem", "position": 2, "name": h1, "item": url}]})
     if kind == "article":
         graph.append({"@type": "Article", "headline": h1, "description": description, "image": img,
-                      "dateModified": TODAY, "mainEntityOfPage": url, "inLanguage": "en-IN",
+                      "dateModified": page_date(slug), "mainEntityOfPage": url, "inLanguage": "en-IN",
                       "author": {"@id": DOMAIN + "/#business"},
                       "publisher": {"@id": DOMAIN + "/#business"}})
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
@@ -284,6 +298,10 @@ def build_inner(slug, meta):
         extra_top = ('<figure class="reel"><video src="/assets/video/plot-21-construction-journey-reel.mp4" poster="/assets/video/plot-21-construction-journey-reel-poster.jpg" controls muted playsinline preload="metadata" style="width:100%;max-width:420px;display:block;margin:0 auto;border-radius:12px" aria-label="30-second video: the construction journey of Plot 21, Emaar Marbella, from steel mesh to basement columns"></video>'
                      '<figcaption><strong>28 November 2026</strong> From steel mesh to basement columns: 30 seconds from our site.</figcaption></figure>'
                      + '<div class="gallery two">' + "".join(fig(*g) for g in PROGRESS) + "</div>")
+    others = [(k, m) for k, m in PAGES.items() if k != slug]
+    article += ('<section class="see-also" aria-label="More from Bhutani Realtors"><h2>More from Bhutani Realtors</h2><ul>'
+                + "".join(f'<li><a href="/{k}">{esc(m["title"].split(" | ")[0])}</a>: {esc(m["description"])}</li>' for k, m in others)
+                + '</ul></section>')
     body = f"""<div class="wrap content">
 {extra_top}
 <article class="prose">
@@ -462,7 +480,7 @@ def build_extras(pages, titles):
     urls = [("", "1.0")] + [(s, "0.8") for s in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for s, pr in urls:
-        sm.append(f"  <url><loc>{DOMAIN}/{s}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>")
+        sm.append(f"  <url><loc>{DOMAIN}/{s}</loc><lastmod>{LASTMOD_NEW.get(s or "/", {}).get("date") or page_date(s)}</lastmod><priority>{pr}</priority></url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
@@ -497,11 +515,18 @@ def build_extras(pages, titles):
 
 def main():
     pages = json.load(open(os.path.join(ROOT, "pages.json")))
+    PAGES.update(pages)
+    lm = os.path.join(OUT, "lastmod.json")
+    try:
+        LASTMOD.update(json.load(open(lm)))
+    except Exception:
+        pass
     titles = {}
     build_home()
     for slug, meta in pages.items():
         titles[slug] = build_inner(slug, meta)
     build_extras(pages, titles)
+    json.dump(LASTMOD_NEW, open(lm, "w"), indent=1, sort_keys=True)
     add_trailing_slashes(pages)
     print(f"built {len(pages) + 1} pages")
 
