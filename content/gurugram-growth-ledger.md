@@ -1,5 +1,21 @@
 # Gurugram Growth Ledger
 
+## Gurugram Growth Ledger — 22 Dec 2026: Completed-Home Values on GCER and SPR Doubled in Four Years, and Gurugram Leads NCR Office Leasing
+
+**1. Values on Golf Course Extension Road and SPR doubled between 2021 and 2025.** A report of 17 December, citing Savills India's year-end 2025 study, puts the average capital value of completed homes across the Golf Course Extension Road and Southern Peripheral Road belt at about ₹22,000 per sq ft in 2025, against about ₹11,000 in 2021. Homes under construction moved from about ₹16,000 to ₹21,500 per sq ft over the same period, and plot values grew at a compound 21% a year. These are averages for the whole belt, not a valuation of any one property. Source: [The Realty Today, 17 Dec 2026](https://therealtytoday.com/news/residential/golf-course-extension-road-infrastructural-growth-powers-gurugrams-luxury-housing-corridor)
+
+**2. Gurugram took 63% of Delhi NCR's office leasing in the third quarter.** Cushman & Wakefield counts 3.8 million sq ft leased across the region in Q3 2026 and 10.7 million sq ft in the first nine months of the year. Grade A rents rose 6 to 9% over the year in the region, and 12 to 15% in Gurugram's central business district and NH-8 Prime. Source: [Cushman & Wakefield, Delhi NCR MarketBeat](https://www.cushmanwakefield.com/en/india/insights/delhi-ncr-marketbeat)
+
+**3. Redbrick Offices adds four Gurugram addresses.** The managed-office company said on 18 December that it has leased 1,23,244 sq ft across DLF Building 9A, DLF World Tech Park, Ambience Corporate Tower 2 and Good Earth Business Bay 2, taking its Delhi NCR space to about 3.35 lakh sq ft. Source: [Urban Acres, 18 Dec 2026](https://urbanacres.in/redbrick-offices-adds-1-23-l-uafa51239d019aba36/)
+
+**4. Signature Global plans ₹12,000 crore of Gurugram launches by March 2027.** Its chairman told PTI that three luxury housing projects are planned in the January to March quarter. The locations have not been named in the report, and launches depend on approvals. Source: [Urban Acres, 20 Dec 2026](https://urbanacres.in/signature-global-plans-%E2%82%B91200-ua81645325f27cac84/)
+
+**Why it matters for Golf Course Extension Road:** Offices bring people who want a shorter drive home, and Sector 65 sits between the Golf Course Road and Sohna Road business districts. The same 17 December report lists the eight-laning of Golf Course Extension Road and the Greater Southern Peripheral Road among the planned links for the corridor. More on the area in our [Golf Course Extension Road area guide](/golf-course-extension-road-gurugram-guide).
+
+Explore more: See the [luxury builder floors in Emaar Marbella, Sector 65 Gurugram](/emaar-marbella-builder-floors-gurugram), follow the [Plot 21 construction progress](/emaar-marbella-builder-floors-construction-progress), or book a private site visit via WhatsApp on +91-9217648824.
+
+*General information only; not investment advice. Past price movement does not indicate future prices. Verify details with official sources.*
+
 ## Gurugram Growth Ledger — 03 Dec 2026: Emaar Applies to Add 12 New Villas in Marbella, and Elevate Vista Launches on GCER
 
 **1. Marbella North: Emaar seeks HRERA registration for a new villa phase in Sectors 65–66.** Emaar India Limited has applied to Haryana RERA, Gurugram, to register "Marbella North", residential villas on 12 plots across 1.189 acres, described as Phase 7 of the residential plotted colony in Sectors 65 and 66. The application is dated 10 November 2026 and HRERA's public notice is dated 17 November 2026; the Authority has fixed a hearing for 7 December 2026 at 11 am. This is an application, not yet a registration, so sizes, prices and timelines are not public. Source: [HRERA Gurugram public notice, 17 Nov 2026 (PDF)](https://haryanarera.gov.in/login/viewPdf/NDI4Mw==)
