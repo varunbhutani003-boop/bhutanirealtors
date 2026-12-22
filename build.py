@@ -320,9 +320,9 @@ def latest_pulse():
 
 
 def build_home():
-    title = "Bhutani Realtors | Gurugram Property: Resale, Rentals, Plots, New Launches, NRI Care"
-    desc = ("Gurugram real-estate agency for resale, rentals, plots and builder floors, new launches with developers, commercial "
-            "property and NRI property management. Exclusive mandate: luxury builder floors in Emaar Marbella, Golf Course Extension Road.")
+    title = "Bhutani Realtors Gurugram: Resale, Rentals, Plots, Floors"
+    desc = ("Bhutani Realtors, Sector 38, Gurugram: resale, rentals, plots, builder floors, new launches, commercial property "
+            "and NRI property care. Site visits on WhatsApp.")
     hero = f"""<section class="hero" style="background-image:linear-gradient(90deg,rgba(10,20,40,.88),rgba(10,20,40,.45)),url({IMG}emaar-marbella-palm-avenue-gurugram.webp)">
   <div class="wrap">
     <p class="eyebrow">Gurugram real estate · End to end</p>
@@ -498,13 +498,13 @@ def build_extras(pages, titles):
     os.makedirs(os.path.join(OUT, "property-pulse"), exist_ok=True)
     open(os.path.join(OUT, "property-pulse", "index.html"), "w").write(
         f'<!doctype html><meta charset="utf-8"><title>Gurugram Growth Ledger | Bhutani Realtors</title>'
-        f'<link rel="canonical" href="{DOMAIN}/gurugram-growth-ledger/"><meta name="robots" content="noindex">'
+        f'<link rel="canonical" href="{DOMAIN}/gurugram-growth-ledger/">'
         f'<meta http-equiv="refresh" content="0; url=/gurugram-growth-ledger/"><a href="/gurugram-growth-ledger/">Continue to the Gurugram Growth Ledger</a>')
     # the old Google Site used /home
     os.makedirs(os.path.join(OUT, "home"), exist_ok=True)
     open(os.path.join(OUT, "home", "index.html"), "w").write(
         f'<!doctype html><meta charset="utf-8"><title>Bhutani Realtors</title><link rel="canonical" href="{DOMAIN}/">'
-        f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/"><a href="/">Continue to Bhutani Realtors</a>')
+        f'<meta http-equiv="refresh" content="0; url=/"><a href="/">Continue to Bhutani Realtors</a>')
     nf = page("404", "Page not found | Bhutani Realtors", "This page could not be found.",
               '<div class="wrap prose"><p>The page you were looking for has moved or does not exist. Try the '
               '<a href="/">home page</a> or the <a href="/emaar-marbella-builder-floors-gurugram">Emaar Marbella builder floors</a>.</p></div>',
